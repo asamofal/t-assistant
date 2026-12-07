@@ -38,16 +38,16 @@
     "format": "oxfmt"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@types/node": "^26.6.2",
-    "oxfmt": "^0.70.0",
-    "oxlint": "^1.85.0",
-    "tsup": "^8.5.1",
+    "@changesets/cli": "^3.1.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsup": "^9.0.0",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "chalk": "^6.0.0",
-    "commander": "^15.0.0",
-    "glob": "^13.0.6"
+    "chalk": "^6.0.1",
+    "commander": "^15.1.0",
+    "glob": "^15.0.2"
   }
 }
