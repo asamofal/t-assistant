@@ -1,5 +1,15 @@
 # t-assistant
 
+## 0.4.1
+
+### Patch Changes
+
+- e12ff68: Upgrade dependencies, including `glob` to v15 to clear the `glob` and `minimatch` security advisories
+  
+  - `glob` 13 → 15, which brings `minimatch` 11
+  - `chalk` 6.0.1, `commander` 15.1.0
+  - the same source files are matched as before
+
 ## 0.4.0
 
 ### Minor Changes
